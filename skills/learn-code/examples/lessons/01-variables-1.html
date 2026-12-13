@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Variables: named boxes for values</title>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body data-page="01-variables-1" data-root=".." data-lang="js">
+
+<h1>Variables: named boxes for values</h1>
+<p class="lede">A program has to remember things: a score, a name, whether you are signed in. A <span class="term" data-real="variable">named box</span> is how it remembers.</p>
+
+<section class="concept" id="variable" data-name="Variable">
+  <h2>Variable</h2>
+  <p class="what">A variable is a name that holds a value. You make one with <code>let</code>, give it a name, and put a value in it with <code>=</code>.</p>
+  <div class="codeblock"><span class="file">score.js</span><pre>let score = 10
+console.log(score)</pre></div>
+  <p class="why">Without variables, a program forgets every value the moment it uses it. A variable lets you store a value once and use it again later by name.</p>
+  <div class="where"><p>A shopping site stores the number of items in your cart in a variable. When you add an item, it changes that variable and the cart badge shows the new number.</p></div>
+  <div class="card view3d" data-scene="variables" data-values='{"score": 10}' data-code-for="try-score">
+    <span class="tag">See it in 3D</span>
+    <p>Each crate is a variable. Edit the code in the Try it box below and the crates follow.</p>
+  </div>
+  <div class="real-code"><div class="codeblock"><span class="file">cart.js</span><pre>let itemsInCart = 0
+itemsInCart = itemsInCart + 1
+console.log(`Cart: ${itemsInCart} item`)</pre></div></div>
+  <ul class="mistakes">
+    <li>Using a variable before creating it with <code>let</code>. JavaScript stops with a ReferenceError.</li>
+    <li>Spelling the name differently later. <code>Score</code> and <code>score</code> are two different names.</li>
+  </ul>
+  <div class="video" data-youtube="DHjqpvDnNGE" data-start="0" data-title="JavaScript in 100 Seconds" data-channel="Fireship"></div>
+</section>
+
+<section class="concept" id="assignment" data-name="Assignment">
+  <h2>Changing a variable</h2>
+  <p class="what">Writing <code>score = 15</code> puts a new value into an existing variable. The old value is thrown away. Read <code>=</code> (equals sign) as "now holds", not "is equal to".</p>
+  <p class="why">Programs change over time: the score goes up, the timer counts down. Changing a variable is how a program keeps up.</p>
+  <div class="where"><p>A game adds points to a <code>score</code> variable every time you hit a target.</p></div>
+  <div class="real-code"><div class="codeblock"><span class="file">game.js</span><pre>let score = 10
+score = score + 5
+console.log(score)</pre></div></div>
+  <ul class="mistakes">
+    <li>Reading <code>=</code> as a question. It never checks anything; it stores. Checking uses <code>===</code> (triple equals), which you will meet in lesson 2.</li>
+    <li>Writing <code>let</code> again when changing it. <code>let score = 15</code> a second time is an error; drop the <code>let</code>.</li>
+  </ul>
+</section>
+
+<div class="new-symbols" data-symbols="=,+,(),`,${}"></div>
+
+<h2>Check your understanding</h2>
+
+<div class="card exercise predict">
+  <span class="tag">Predict</span>
+  <p>What does this print?</p>
+  <pre>let score = 10
+score = score + 5
+console.log(score)</pre>
+  <script type="application/json" class="options">[
+    {"text": "15", "right": true, "why": "Line 2 reads the box (10), adds 5, and stores 15 back in it."},
+    {"text": "10", "why": "Line 2 changes the box. The old 10 is replaced by 15."},
+    {"text": "score + 5", "why": "JavaScript works out score + 5 first, so the box gets a number, not the text."}
+  ]</script>
+</div>
+
+<div class="card exercise playground" id="try-score" data-lang="js">
+  <span class="tag">Try it</span>
+  <p>Make a variable called <code>lives</code> that holds 3, then print it with <code>console.log</code>.</p>
+  <textarea rows="4">let score = 10
+</textarea>
+  <script type="application/json" class="pg-tests">{
+    "tests": [
+      {"name": "Make a variable named lives", "code_has": "let\\s+lives\\s*=",
+       "hints": ["You need a new line that starts with let.", "The pattern is: let, then the name, then =, then the value.", "Try: let lives = 3"]},
+      {"name": "The output should be 3", "expect": "3",
+       "hints": ["Nothing shows up until you print it.", "console.log needs parentheses around what it shows.", "Add a line: console.log(lives)"]}
+    ],
+    "success": "You made a variable and printed it."
+  }</script>
+</div>
+
+<div class="card exercise parsons" data-hints='["JavaScript runs top to bottom. A box needs a value before you can change it.", "Create it first, change it second, print it last."]' data-success="You read code like JavaScript does, top to bottom.">
+  <span class="tag">Order it</span>
+  <p>Put the lines in order so the program prints <code>4</code>.</p>
+  <pre>let coins = 2
+coins = coins * 2
+console.log(coins)</pre>
+</div>
+
+<div class="card exercise task" data-xp="30" data-lang="js" data-run="node wallet.js">
+  <h3>Build a tiny wallet in VS Code</h3>
+  <ol class="steps">
+    <li>Download the starter file and open its folder in VS Code.</li>
+    <li>Create a variable <code>balance</code> holding 50.</li>
+    <li>Spend 20: change <code>balance</code> so it holds 20 less.</li>
+    <li>Print <code>balance</code>, run <code>node wallet.js</code> in the terminal, and paste what it prints below.</li>
+  </ol>
+  <script type="application/json" class="task-files">{"wallet.js": "// Your wallet program. Follow the steps on the lesson page.\n"}</script>
+  <script type="application/json" class="pg-tests">{"tests": [{"name": "The program should print 30", "expect": "30", "hints": ["Start at 50 and take away 20.", "Change balance with balance = balance - 20.", "The last line is console.log(balance)."]}], "success": "Your wallet program works."}</script>
+</div>
+
+<div class="card exercise playground boss" data-lang="js" data-xp="50" data-boss="Fix the broken counter">
+  <p>This counter should print <code>3</code>, but it has two bugs. Fix them.</p>
+  <textarea rows="5">let count = 1
+Count = count + 1
+let count = count + 1
+console.log(count)</textarea>
+  <script type="application/json" class="pg-tests">{"tests": [
+    {"name": "The code runs without errors", "code_lacks": "let\\s+count[\\s\\S]*let\\s+count", "hints": ["You can only create count with let once.", "Look at line 3.", "Remove the let on line 3."]},
+    {"name": "The output should be 3", "expect": "3", "hints": ["Names must match exactly, including capitals.", "Look at line 2.", "Change Count to count on line 2."]}
+  ], "success": "Both bugs fixed."}</script>
+</div>
+
+<p class="source">Sources: <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Variables">MDN: Storing the information you need, variables</a>; <a href="https://javascript.info/variables">javascript.info: Variables</a>.</p>
+
+<script src="../course.js"></script>
+<script src="../assets/icons.js"></script>
+<script src="../assets/nav.js"></script>
+<script src="../assets/playground.js"></script>
+<script src="../assets/exercises.js"></script>
+<script src="../assets/scrubber.js"></script>
+<script src="../assets/words.js"></script>
+<script src="../assets/concept.js"></script>
+<script src="../assets/symbols.js"></script>
+<script src="../assets/task.js"></script>
+<script src="../assets/boss.js"></script>
+<script src="../assets/view3d.js"></script>
+</body>
+</html>

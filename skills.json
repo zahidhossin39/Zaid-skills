@@ -1,0 +1,1695 @@
+{
+ "placeholders": {
+  "{{PROJECTS}}": "your projects folder",
+  "{{SECOND_BRAIN}}": "your Obsidian vault folder"
+ },
+ "plugins": {
+  "antigravity": [
+   {
+    "git": null,
+    "install": [
+     "agy plugin install android-cli-plugin"
+    ],
+    "plugin": "android-cli-plugin"
+   },
+   {
+    "git": null,
+    "install": [
+     "agy plugin install angry-effort-slider"
+    ],
+    "plugin": "angry-effort-slider"
+   },
+   {
+    "git": null,
+    "install": [
+     "agy plugin install bright-rainbow"
+    ],
+    "plugin": "bright-rainbow"
+   },
+   {
+    "git": null,
+    "install": [
+     "agy plugin install chrome-devtools-plugin"
+    ],
+    "plugin": "chrome-devtools-plugin"
+   },
+   {
+    "git": "https://github.com/google/elephant-goldfish-model.git",
+    "install": [
+     "git clone https://github.com/google/elephant-goldfish-model.git ~/.gemini/config/plugins/egm"
+    ],
+    "plugin": "egm"
+   },
+   {
+    "git": null,
+    "install": [
+     "agy plugin install google-antigravity-sdk"
+    ],
+    "plugin": "google-antigravity-sdk"
+   },
+   {
+    "git": null,
+    "install": [
+     "agy plugin install google-developer-knowledge"
+    ],
+    "plugin": "google-developer-knowledge"
+   },
+   {
+    "git": null,
+    "install": [
+     "agy plugin install google_maps_platform"
+    ],
+    "plugin": "google_maps_platform"
+   },
+   {
+    "git": "https://github.com/GoogleChrome/modern-web-guidance.git",
+    "install": [
+     "git clone https://github.com/GoogleChrome/modern-web-guidance.git ~/.gemini/config/plugins/modern-web-guidance"
+    ],
+    "plugin": "modern-web-guidance"
+   }
+  ],
+  "claude": [
+   {
+    "install": [
+     "claude plugin marketplace add google/elephant-goldfish-model",
+     "claude plugin install egm@egm"
+    ],
+    "marketplace": "google/elephant-goldfish-model",
+    "plugin": "egm@egm",
+    "version": "0.2.0"
+   },
+   {
+    "install": [
+     "claude plugin marketplace add GoogleChrome/modern-web-guidance",
+     "claude plugin install modern-web-guidance@googlechrome"
+    ],
+    "marketplace": "GoogleChrome/modern-web-guidance",
+    "plugin": "modern-web-guidance@googlechrome",
+    "version": "1.0.4"
+   }
+  ]
+ },
+ "removed": [],
+ "skills": {
+  "Spawn-Gemini": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "source": "own"
+  },
+  "Spawn-Kimi": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "source": "own"
+  },
+  "addictive-storytelling": {
+   "apps": [
+    "claude",
+    "antigravity"
+   ],
+   "source": "own"
+  },
+  "adhd": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/UditAkhourii__adhd.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "skills/adhd",
+   "registry": {
+    "skillPath": "skills/adhd/SKILL.md",
+    "source": "UditAkhourii/adhd"
+   },
+   "source": "UditAkhourii/adhd"
+  },
+  "android-cli": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/android__android-cli-plugin__plugins_android-cli-claude_skills_android-cli.txt",
+   "path": "plugins/android-cli-claude/skills/android-cli",
+   "registry": {
+    "skillPath": "plugins/android-cli-claude/skills/android-cli/SKILL.md",
+    "source": "android/android-cli-plugin"
+   },
+   "source": "android/android-cli-plugin"
+  },
+  "antigravity-guide": {
+   "apps": [
+    "claude",
+    "antigravity"
+   ],
+   "note": "ships inside Antigravity (agy); Google's, so not republished",
+   "source": "builtin:antigravity",
+   "store": false
+  },
+  "app-launch-film": {
+   "apps": [
+    "claude",
+    "antigravity"
+   ],
+   "source": "own"
+  },
+  "archify": {
+   "apps": [
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/tt-a1i__archify.txt",
+   "path": null,
+   "registry": {
+    "manifest": "skill-release.json",
+    "update": "download archify.zip from the GitHub release (checksum is in the manifest) and replace both copies"
+   },
+   "source": "tt-a1i/archify"
+  },
+  "ask-matt": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/mattpocock__skills.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "skills/engineering/ask-matt",
+   "registry": {
+    "skillPath": "skills/engineering/ask-matt/SKILL.md",
+    "source": "mattpocock/skills"
+   },
+   "source": "mattpocock/skills"
+  },
+  "blast-radius": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/cursor__plugins__pstack.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "pstack/skills/blast-radius",
+   "registry": {
+    "skillPath": "pstack/skills/blast-radius/SKILL.md",
+    "source": "cursor/plugins"
+   },
+   "source": "cursor/plugins"
+  },
+  "bro": {
+   "apps": [
+    "antigravity"
+   ],
+   "license": "licenses/cursor__plugins__pstack.txt",
+   "path": "pstack/skills/bro",
+   "registry": {
+    "skillPath": "pstack/skills/bro/SKILL.md",
+    "source": "cursor/plugins"
+   },
+   "source": "cursor/plugins"
+  },
+  "captions-overlay": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity",
+    "gemini",
+    "antigravity-old",
+    "codex",
+    "cursor"
+   ],
+   "license": "licenses/heygen-com__hyperframes.txt",
+   "path": ".agents/skills/captions-overlay",
+   "registry": {
+    "skillPath": ".agents/skills/captions-overlay/SKILL.md",
+    "source": "heygen-com/hyperframes"
+   },
+   "source": "heygen-com/hyperframes"
+  },
+  "check-skill-updates": {
+   "apps": [
+    "agents",
+    "claude"
+   ],
+   "links": {
+    "claude": "agents"
+   },
+   "source": "own"
+  },
+  "clean-up-skills": {
+   "apps": [
+    "agents",
+    "claude"
+   ],
+   "links": {
+    "claude": "agents"
+   },
+   "source": "own"
+  },
+  "code-review": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/mattpocock__skills.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "skills/engineering/code-review",
+   "registry": {
+    "skillPath": "skills/engineering/code-review/SKILL.md",
+    "source": "mattpocock/skills"
+   },
+   "source": "mattpocock/skills"
+  },
+  "codebase-design": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/mattpocock__skills.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "skills/engineering/codebase-design",
+   "registry": {
+    "skillPath": "skills/engineering/codebase-design/SKILL.md",
+    "source": "mattpocock/skills"
+   },
+   "source": "mattpocock/skills"
+  },
+  "config-gc": {
+   "apps": [
+    "agents",
+    "claude"
+   ],
+   "license": "licenses/affaan-m__ECC.txt",
+   "path": "skills/config-gc",
+   "registry": {
+    "skillPath": "skills/config-gc/SKILL.md",
+    "source": "affaan-m/ECC"
+   },
+   "source": "affaan-m/ECC"
+  },
+  "constraint-driven-development": {
+   "apps": [
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/addyosmani__agent-skills.txt",
+   "path": "skills/constraint-driven-development",
+   "registry": {
+    "skillPath": "skills/constraint-driven-development/SKILL.md",
+    "source": "addyosmani/agent-skills"
+   },
+   "source": "addyosmani/agent-skills"
+  },
+  "council": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/affaan-m__ECC.txt",
+   "path": "skills/council",
+   "registry": {
+    "skillPath": "skills/council/SKILL.md",
+    "source": "affaan-m/ECC"
+   },
+   "source": "affaan-m/ECC"
+  },
+  "cut-the-curve": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity",
+    "gemini",
+    "antigravity-old",
+    "codex",
+    "cursor"
+   ],
+   "license": "licenses/heygen-com__hyperframes.txt",
+   "path": ".agents/skills/cut-the-curve",
+   "registry": {
+    "skillPath": ".agents/skills/cut-the-curve/SKILL.md",
+    "source": "heygen-com/hyperframes"
+   },
+   "source": "heygen-com/hyperframes"
+  },
+  "data-scraper-agent": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/affaan-m__ECC.txt",
+   "path": "skills/data-scraper-agent",
+   "registry": {
+    "skillPath": "skills/data-scraper-agent/SKILL.md",
+    "source": "affaan-m/ECC"
+   },
+   "source": "affaan-m/ECC"
+  },
+  "defuddle": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/kepano__obsidian-skills__plugins_obsidian.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "plugins/obsidian/skills/defuddle",
+   "registry": {
+    "skillPath": "plugins/obsidian/skills/defuddle/SKILL.md",
+    "source": "kepano/obsidian-skills"
+   },
+   "source": "kepano/obsidian-skills"
+  },
+  "diagnosing-bugs": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/mattpocock__skills.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "skills/engineering/diagnosing-bugs",
+   "registry": {
+    "skillPath": "skills/engineering/diagnosing-bugs/SKILL.md",
+    "source": "mattpocock/skills"
+   },
+   "source": "mattpocock/skills"
+  },
+  "discord-name-writer": {
+   "apps": [
+    "claude",
+    "antigravity"
+   ],
+   "source": "own"
+  },
+  "domain-modeling": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/mattpocock__skills.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "skills/engineering/domain-modeling",
+   "registry": {
+    "skillPath": "skills/engineering/domain-modeling/SKILL.md",
+    "source": "mattpocock/skills"
+   },
+   "source": "mattpocock/skills"
+  },
+  "doubt-driven-development": {
+   "apps": [
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/addyosmani__agent-skills.txt",
+   "path": "skills/doubt-driven-development",
+   "registry": {
+    "skillPath": "skills/doubt-driven-development/SKILL.md",
+    "source": "addyosmani/agent-skills"
+   },
+   "source": "addyosmani/agent-skills"
+  },
+  "edit-article": {
+   "apps": [
+    "antigravity"
+   ],
+   "license": "licenses/mattpocock__skills.txt",
+   "note": "removed from upstream; kept as my copy",
+   "path": null,
+   "source": "mattpocock/skills"
+  },
+  "edit-craft": {
+   "apps": [
+    "claude"
+   ],
+   "source": "own"
+  },
+  "figma": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity",
+    "gemini",
+    "antigravity-old",
+    "codex",
+    "cursor"
+   ],
+   "license": "licenses/heygen-com__hyperframes.txt",
+   "path": "skills/figma",
+   "registry": {
+    "skillPath": "skills/figma/SKILL.md",
+    "source": "heygen-com/hyperframes"
+   },
+   "source": "heygen-com/hyperframes"
+  },
+  "frontend-slides": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/affaan-m__ECC.txt",
+   "path": "skills/frontend-slides",
+   "registry": {
+    "skillPath": "skills/frontend-slides/SKILL.md",
+    "source": "affaan-m/ECC"
+   },
+   "source": "affaan-m/ECC"
+  },
+  "google-maps-platform": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/googlemaps__agent-skills.txt",
+   "path": "skills/google-maps-platform",
+   "registry": {
+    "skillPath": "skills/google-maps-platform/SKILL.md",
+    "source": "googlemaps/agent-skills"
+   },
+   "source": "googlemaps/agent-skills"
+  },
+  "graphify": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/safishamsi__graphify.txt",
+   "note": "installed per app by `pip install -U graphifyy` + `graphify install`",
+   "path": null,
+   "registry": {
+    "pypi": "graphifyy",
+    "update": "pip install -U graphifyy, then graphify install --platform windows / agents / antigravity-windows",
+    "versionFile": ".graphify_version"
+   },
+   "source": "safishamsi/graphify",
+   "variants": [
+    "antigravity",
+    "claude"
+   ]
+  },
+  "grill-me": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/mattpocock__skills.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "skills/productivity/grill-me",
+   "registry": {
+    "skillPath": "skills/productivity/grill-me/SKILL.md",
+    "source": "mattpocock/skills"
+   },
+   "source": "mattpocock/skills"
+  },
+  "growth-log": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/affaan-m__ECC.txt",
+   "path": "skills/growth-log",
+   "registry": {
+    "skillPath": "skills/growth-log/SKILL.md",
+    "source": "affaan-m/ECC"
+   },
+   "source": "affaan-m/ECC"
+  },
+  "gsap-core": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/greensock__gsap-skills.txt",
+   "path": "skills/gsap-core",
+   "registry": {
+    "skillPath": "skills/gsap-core/SKILL.md",
+    "source": "greensock/gsap-skills"
+   },
+   "source": "greensock/gsap-skills"
+  },
+  "gsap-frameworks": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/greensock__gsap-skills.txt",
+   "path": "skills/gsap-frameworks",
+   "registry": {
+    "skillPath": "skills/gsap-frameworks/SKILL.md",
+    "source": "greensock/gsap-skills"
+   },
+   "source": "greensock/gsap-skills"
+  },
+  "gsap-performance": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/greensock__gsap-skills.txt",
+   "path": "skills/gsap-performance",
+   "registry": {
+    "skillPath": "skills/gsap-performance/SKILL.md",
+    "source": "greensock/gsap-skills"
+   },
+   "source": "greensock/gsap-skills"
+  },
+  "gsap-plugins": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/greensock__gsap-skills.txt",
+   "path": "skills/gsap-plugins",
+   "registry": {
+    "skillPath": "skills/gsap-plugins/SKILL.md",
+    "source": "greensock/gsap-skills"
+   },
+   "source": "greensock/gsap-skills"
+  },
+  "gsap-react": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/greensock__gsap-skills.txt",
+   "path": "skills/gsap-react",
+   "registry": {
+    "skillPath": "skills/gsap-react/SKILL.md",
+    "source": "greensock/gsap-skills"
+   },
+   "source": "greensock/gsap-skills"
+  },
+  "gsap-scrolltrigger": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/greensock__gsap-skills.txt",
+   "path": "skills/gsap-scrolltrigger",
+   "registry": {
+    "skillPath": "skills/gsap-scrolltrigger/SKILL.md",
+    "source": "greensock/gsap-skills"
+   },
+   "source": "greensock/gsap-skills"
+  },
+  "gsap-timeline": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/greensock__gsap-skills.txt",
+   "path": "skills/gsap-timeline",
+   "registry": {
+    "skillPath": "skills/gsap-timeline/SKILL.md",
+    "source": "greensock/gsap-skills"
+   },
+   "source": "greensock/gsap-skills"
+  },
+  "gsap-utils": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/greensock__gsap-skills.txt",
+   "path": "skills/gsap-utils",
+   "registry": {
+    "skillPath": "skills/gsap-utils/SKILL.md",
+    "source": "greensock/gsap-skills"
+   },
+   "source": "greensock/gsap-skills"
+  },
+  "handoff": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/mattpocock__skills.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "skills/productivity/handoff",
+   "registry": {
+    "skillPath": "skills/productivity/handoff/SKILL.md",
+    "source": "mattpocock/skills"
+   },
+   "source": "mattpocock/skills"
+  },
+  "hyperframes": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity",
+    "gemini",
+    "antigravity-old",
+    "codex",
+    "cursor"
+   ],
+   "license": "licenses/heygen-com__hyperframes.txt",
+   "path": "skills/hyperframes",
+   "registry": {
+    "skillPath": "skills/hyperframes/SKILL.md",
+    "source": "heygen-com/hyperframes"
+   },
+   "source": "heygen-com/hyperframes"
+  },
+  "hyperframes-cli": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity",
+    "gemini",
+    "antigravity-old",
+    "codex",
+    "cursor"
+   ],
+   "license": "licenses/heygen-com__hyperframes.txt",
+   "path": "skills/hyperframes-cli",
+   "registry": {
+    "skillPath": "skills/hyperframes-cli/SKILL.md",
+    "source": "heygen-com/hyperframes"
+   },
+   "source": "heygen-com/hyperframes"
+  },
+  "hyperframes-registry": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity",
+    "gemini",
+    "antigravity-old",
+    "codex",
+    "cursor"
+   ],
+   "license": "licenses/heygen-com__hyperframes.txt",
+   "path": "skills/hyperframes-registry",
+   "registry": {
+    "skillPath": "skills/hyperframes-registry/SKILL.md",
+    "source": "heygen-com/hyperframes"
+   },
+   "source": "heygen-com/hyperframes"
+  },
+  "img2threejs": {
+   "apps": [
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/img2threejs__img2.txt",
+   "links": {
+    "antigravity": "claude"
+   },
+   "path": null,
+   "source": "img2threejs/img2"
+  },
+  "impeccable": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/pbakaus__impeccable.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": ".agents/skills/impeccable",
+   "registry": {
+    "skillPath": ".agents/skills/impeccable/SKILL.md",
+    "source": "pbakaus/impeccable"
+   },
+   "source": "pbakaus/impeccable"
+  },
+  "implement": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/mattpocock__skills.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "skills/engineering/implement",
+   "registry": {
+    "skillPath": "skills/engineering/implement/SKILL.md",
+    "source": "mattpocock/skills"
+   },
+   "source": "mattpocock/skills"
+  },
+  "implement-spec": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/mattpocock__skills.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "skills/engineering/implement-spec",
+   "registry": {
+    "skillPath": "skills/engineering/implement-spec/SKILL.md",
+    "source": "mattpocock/skills"
+   },
+   "source": "mattpocock/skills"
+  },
+  "improve-codebase-architecture": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/mattpocock__skills.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "skills/engineering/improve-codebase-architecture",
+   "registry": {
+    "skillPath": "skills/engineering/improve-codebase-architecture/SKILL.md",
+    "source": "mattpocock/skills"
+   },
+   "source": "mattpocock/skills"
+  },
+  "json-canvas": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/kepano__obsidian-skills__plugins_obsidian.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "plugins/obsidian/skills/json-canvas",
+   "registry": {
+    "skillPath": "plugins/obsidian/skills/json-canvas/SKILL.md",
+    "source": "kepano/obsidian-skills"
+   },
+   "source": "kepano/obsidian-skills"
+  },
+  "last30days": {
+   "apps": [
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/mvanhorn__last30days-skill.txt",
+   "path": "skills/last30days",
+   "registry": {
+    "skillPath": "skills/last30days/SKILL.md",
+    "source": "mvanhorn/last30days-skill"
+   },
+   "source": "mvanhorn/last30days-skill"
+  },
+  "learn-code": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "source": "own"
+  },
+  "loop-design-check": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/affaan-m__ECC.txt",
+   "path": "skills/loop-design-check",
+   "registry": {
+    "skillPath": "skills/loop-design-check/SKILL.md",
+    "source": "affaan-m/ECC"
+   },
+   "source": "affaan-m/ECC"
+  },
+  "loop-me": {
+   "apps": [
+    "antigravity"
+   ],
+   "license": "licenses/mattpocock__skills.txt",
+   "path": "skills/in-progress/loop-me",
+   "registry": {
+    "skillPath": "skills/in-progress/loop-me/SKILL.md",
+    "source": "mattpocock/skills"
+   },
+   "source": "mattpocock/skills"
+  },
+  "media-use": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity",
+    "gemini",
+    "antigravity-old",
+    "codex",
+    "cursor"
+   ],
+   "license": "licenses/heygen-com__hyperframes.txt",
+   "path": "skills/media-use",
+   "registry": {
+    "skillPath": "skills/media-use/SKILL.md",
+    "source": "heygen-com/hyperframes"
+   },
+   "source": "heygen-com/hyperframes"
+  },
+  "migrate-to-shoehorn": {
+   "apps": [
+    "antigravity"
+   ],
+   "license": "licenses/mattpocock__skills.txt",
+   "path": "skills/misc/migrate-to-shoehorn",
+   "registry": {
+    "skillPath": "skills/misc/migrate-to-shoehorn/SKILL.md",
+    "source": "mattpocock/skills"
+   },
+   "source": "mattpocock/skills"
+  },
+  "motion-doctrine": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity",
+    "gemini",
+    "antigravity-old",
+    "codex",
+    "cursor"
+   ],
+   "license": "licenses/heygen-com__hyperframes.txt",
+   "path": ".agents/skills/motion-doctrine",
+   "registry": {
+    "skillPath": ".agents/skills/motion-doctrine/SKILL.md",
+    "source": "heygen-com/hyperframes"
+   },
+   "source": "heygen-com/hyperframes"
+  },
+  "no-website-leads": {
+   "apps": [
+    "antigravity"
+   ],
+   "source": "own"
+  },
+  "obsidian-bases": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/kepano__obsidian-skills__plugins_obsidian.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "plugins/obsidian/skills/obsidian-bases",
+   "registry": {
+    "skillPath": "plugins/obsidian/skills/obsidian-bases/SKILL.md",
+    "source": "kepano/obsidian-skills"
+   },
+   "source": "kepano/obsidian-skills"
+  },
+  "obsidian-cli": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/kepano__obsidian-skills__plugins_obsidian.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "plugins/obsidian/skills/obsidian-cli",
+   "registry": {
+    "skillPath": "plugins/obsidian/skills/obsidian-cli/SKILL.md",
+    "source": "kepano/obsidian-skills"
+   },
+   "source": "kepano/obsidian-skills"
+  },
+  "obsidian-markdown": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/kepano__obsidian-skills__plugins_obsidian.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "plugins/obsidian/skills/obsidian-markdown",
+   "registry": {
+    "skillPath": "plugins/obsidian/skills/obsidian-markdown/SKILL.md",
+    "source": "kepano/obsidian-skills"
+   },
+   "source": "kepano/obsidian-skills"
+  },
+  "obsidian-vault": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "source": "own"
+  },
+  "oversized-cursor": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity",
+    "gemini",
+    "antigravity-old",
+    "codex",
+    "cursor"
+   ],
+   "license": "licenses/heygen-com__hyperframes.txt",
+   "path": ".agents/skills/oversized-cursor",
+   "registry": {
+    "skillPath": ".agents/skills/oversized-cursor/SKILL.md",
+    "source": "heygen-com/hyperframes"
+   },
+   "source": "heygen-com/hyperframes"
+  },
+  "ponytail": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/DietrichGebert__ponytail.txt",
+   "path": "skills/ponytail",
+   "registry": {
+    "skillPath": "skills/ponytail/SKILL.md",
+    "source": "DietrichGebert/ponytail"
+   },
+   "source": "DietrichGebert/ponytail",
+   "variants": [
+    "claude"
+   ]
+  },
+  "ponytail-audit": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/DietrichGebert__ponytail.txt",
+   "path": "skills/ponytail-audit",
+   "registry": {
+    "skillPath": "skills/ponytail-audit/SKILL.md",
+    "source": "DietrichGebert/ponytail"
+   },
+   "source": "DietrichGebert/ponytail",
+   "variants": [
+    "claude"
+   ]
+  },
+  "ponytail-debt": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/DietrichGebert__ponytail.txt",
+   "path": "skills/ponytail-debt",
+   "registry": {
+    "skillPath": "skills/ponytail-debt/SKILL.md",
+    "source": "DietrichGebert/ponytail"
+   },
+   "source": "DietrichGebert/ponytail",
+   "variants": [
+    "claude"
+   ]
+  },
+  "ponytail-review": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/DietrichGebert__ponytail.txt",
+   "path": "skills/ponytail-review",
+   "registry": {
+    "skillPath": "skills/ponytail-review/SKILL.md",
+    "source": "DietrichGebert/ponytail"
+   },
+   "source": "DietrichGebert/ponytail",
+   "variants": [
+    "claude"
+   ]
+  },
+  "principle-make-operations-idempotent": {
+   "apps": [
+    "antigravity"
+   ],
+   "license": "licenses/cursor__plugins__pstack.txt",
+   "path": "pstack/skills/principle-make-operations-idempotent",
+   "registry": {
+    "skillPath": "pstack/skills/principle-make-operations-idempotent/SKILL.md",
+    "source": "cursor/plugins"
+   },
+   "source": "cursor/plugins"
+  },
+  "production-audit": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/affaan-m__ECC.txt",
+   "path": "skills/production-audit",
+   "registry": {
+    "skillPath": "skills/production-audit/SKILL.md",
+    "source": "affaan-m/ECC"
+   },
+   "source": "affaan-m/ECC"
+  },
+  "prototype": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/mattpocock__skills.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "skills/engineering/prototype",
+   "registry": {
+    "skillPath": "skills/engineering/prototype/SKILL.md",
+    "source": "mattpocock/skills"
+   },
+   "source": "mattpocock/skills"
+  },
+  "rea-video": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity",
+    "gemini",
+    "antigravity-old"
+   ],
+   "license": "licenses/JuneYaooo__rea-video.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "skills/rea-video",
+   "registry": {
+    "skillPath": "skills/rea-video/SKILL.md",
+    "source": "JuneYaooo/rea-video"
+   },
+   "source": "JuneYaooo/rea-video"
+  },
+  "react-performance": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/affaan-m__ECC.txt",
+   "path": "skills/react-performance",
+   "registry": {
+    "skillPath": "skills/react-performance/SKILL.md",
+    "source": "affaan-m/ECC"
+   },
+   "source": "affaan-m/ECC"
+  },
+  "remotion-to-hyperframes": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity",
+    "gemini",
+    "antigravity-old",
+    "codex",
+    "cursor"
+   ],
+   "license": "licenses/heygen-com__hyperframes.txt",
+   "path": "skills/remotion-to-hyperframes",
+   "registry": {
+    "skillPath": "skills/remotion-to-hyperframes/SKILL.md",
+    "source": "heygen-com/hyperframes"
+   },
+   "source": "heygen-com/hyperframes"
+  },
+  "resolving-merge-conflicts": {
+   "apps": [
+    "antigravity"
+   ],
+   "license": "licenses/mattpocock__skills.txt",
+   "note": "removed from upstream; kept as my copy",
+   "path": null,
+   "source": "mattpocock/skills"
+  },
+  "retro": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/mattpocock__skills.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "skills/engineering/retro",
+   "registry": {
+    "skillPath": "skills/engineering/retro/SKILL.md",
+    "source": "mattpocock/skills"
+   },
+   "source": "mattpocock/skills"
+  },
+  "reverse-any-video": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/heygen-com__hyperframes.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "skills/reverse-any-video",
+   "registry": {
+    "skillPath": "skills/reverse-any-video/SKILL.md",
+    "source": "heygen-com/hyperframes"
+   },
+   "source": "heygen-com/hyperframes"
+  },
+  "reverse-engineer-anything": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/morluto__rea.txt",
+   "path": ".agents/skills/reverse-engineer-anything",
+   "registry": {
+    "skillPath": ".agents/skills/reverse-engineer-anything/SKILL.md",
+    "source": "morluto/rea"
+   },
+   "source": "morluto/rea"
+  },
+  "seam-craft": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity",
+    "gemini",
+    "antigravity-old",
+    "codex",
+    "cursor"
+   ],
+   "license": "licenses/heygen-com__hyperframes.txt",
+   "path": ".agents/skills/seam-craft",
+   "registry": {
+    "skillPath": ".agents/skills/seam-craft/SKILL.md",
+    "source": "heygen-com/hyperframes"
+   },
+   "source": "heygen-com/hyperframes"
+  },
+  "seo": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/affaan-m__ECC.txt",
+   "path": "skills/seo",
+   "registry": {
+    "skillPath": "skills/seo/SKILL.md",
+    "source": "affaan-m/ECC"
+   },
+   "source": "affaan-m/ECC"
+  },
+  "setup-matt-pocock-skills": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/mattpocock__skills.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "skills/engineering/setup-matt-pocock-skills",
+   "registry": {
+    "skillPath": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
+    "source": "mattpocock/skills"
+   },
+   "source": "mattpocock/skills"
+  },
+  "setup-pre-commit": {
+   "apps": [
+    "antigravity"
+   ],
+   "license": "licenses/mattpocock__skills.txt",
+   "path": "skills/misc/setup-pre-commit",
+   "registry": {
+    "skillPath": "skills/misc/setup-pre-commit/SKILL.md",
+    "source": "mattpocock/skills"
+   },
+   "source": "mattpocock/skills"
+  },
+  "setup-ts-deep-modules": {
+   "apps": [
+    "antigravity"
+   ],
+   "license": "licenses/mattpocock__skills.txt",
+   "path": "skills/in-progress/setup-ts-deep-modules",
+   "registry": {
+    "skillPath": "skills/in-progress/setup-ts-deep-modules/SKILL.md",
+    "source": "mattpocock/skills"
+   },
+   "source": "mattpocock/skills"
+  },
+  "show-me-your-work": {
+   "apps": [
+    "antigravity"
+   ],
+   "license": "licenses/cursor__plugins__pstack.txt",
+   "path": "pstack/skills/show-me-your-work",
+   "registry": {
+    "skillPath": "pstack/skills/show-me-your-work/SKILL.md",
+    "source": "cursor/plugins"
+   },
+   "source": "cursor/plugins"
+  },
+  "slideshow": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity",
+    "gemini",
+    "antigravity-old",
+    "codex",
+    "cursor"
+   ],
+   "license": "licenses/heygen-com__hyperframes.txt",
+   "path": "skills/slideshow",
+   "registry": {
+    "skillPath": "skills/slideshow/SKILL.md",
+    "source": "heygen-com/hyperframes"
+   },
+   "source": "heygen-com/hyperframes"
+  },
+  "style-sampling": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/heygen-com__hyperframes.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "skills/style-sampling",
+   "registry": {
+    "skillPath": "skills/style-sampling/SKILL.md",
+    "source": "heygen-com/hyperframes"
+   },
+   "source": "heygen-com/hyperframes"
+  },
+  "tdd": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/mattpocock__skills.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "skills/engineering/tdd",
+   "registry": {
+    "skillPath": "skills/engineering/tdd/SKILL.md",
+    "source": "mattpocock/skills"
+   },
+   "source": "mattpocock/skills"
+  },
+  "teach": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/mattpocock__skills.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "skills/productivity/teach",
+   "registry": {
+    "skillPath": "skills/productivity/teach/SKILL.md",
+    "source": "mattpocock/skills"
+   },
+   "source": "mattpocock/skills"
+  },
+  "technical-writing": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/cursor__plugins__pstack.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "pstack/skills/technical-writing",
+   "registry": {
+    "skillPath": "pstack/skills/technical-writing/SKILL.md",
+    "source": "cursor/plugins"
+   },
+   "source": "cursor/plugins"
+  },
+  "to-questionnaire": {
+   "apps": [
+    "antigravity"
+   ],
+   "license": "licenses/mattpocock__skills.txt",
+   "path": "skills/productivity/to-questionnaire",
+   "registry": {
+    "skillPath": "skills/productivity/to-questionnaire/SKILL.md",
+    "source": "mattpocock/skills"
+   },
+   "source": "mattpocock/skills"
+  },
+  "to-spec": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/mattpocock__skills.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "skills/engineering/to-spec",
+   "registry": {
+    "skillPath": "skills/engineering/to-spec/SKILL.md",
+    "source": "mattpocock/skills"
+   },
+   "source": "mattpocock/skills"
+  },
+  "to-tickets": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/mattpocock__skills.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "skills/engineering/to-tickets",
+   "registry": {
+    "skillPath": "skills/engineering/to-tickets/SKILL.md",
+    "source": "mattpocock/skills"
+   },
+   "source": "mattpocock/skills"
+  },
+  "triage": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/mattpocock__skills.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "skills/engineering/triage",
+   "registry": {
+    "skillPath": "skills/engineering/triage/SKILL.md",
+    "source": "mattpocock/skills"
+   },
+   "source": "mattpocock/skills"
+  },
+  "typescript-best-practices": {
+   "apps": [
+    "antigravity"
+   ],
+   "license": "licenses/cursor__plugins__pstack.txt",
+   "path": "pstack/skills/typescript-best-practices",
+   "registry": {
+    "skillPath": "pstack/skills/typescript-best-practices/SKILL.md",
+    "source": "cursor/plugins"
+   },
+   "source": "cursor/plugins"
+  },
+  "ui-demo": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/affaan-m__ECC.txt",
+   "path": "skills/ui-demo",
+   "registry": {
+    "skillPath": "skills/ui-demo/SKILL.md",
+    "source": "affaan-m/ECC"
+   },
+   "source": "affaan-m/ECC"
+  },
+  "ui-ux-pro-max": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/nextlevelbuilder__ui-ux-pro-max-skill.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": ".claude/skills/ui-ux-pro-max",
+   "registry": {
+    "skillPath": ".claude/skills/ui-ux-pro-max/SKILL.md",
+    "source": "nextlevelbuilder/ui-ux-pro-max-skill"
+   },
+   "source": "nextlevelbuilder/ui-ux-pro-max-skill"
+  },
+  "unslop": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/poteto__plugins__pstack.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "pstack/skills/unslop",
+   "registry": {
+    "skillPath": "pstack/skills/unslop/SKILL.md",
+    "source": "poteto/plugins"
+   },
+   "source": "poteto/plugins"
+  },
+  "vidgen-3d": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "source": "own"
+  },
+  "vidgen-3d-audio-qa": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "source": "own"
+  },
+  "vidgen-3d-characters": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "source": "own"
+  },
+  "vidgen-3d-cinema": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "source": "own"
+  },
+  "vidgen-3d-world": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "source": "own"
+  },
+  "wait-what": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/mattpocock__skills.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "skills/productivity/wait-what",
+   "registry": {
+    "skillPath": "skills/productivity/wait-what/SKILL.md",
+    "source": "mattpocock/skills"
+   },
+   "source": "mattpocock/skills"
+  },
+  "wayfinder": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/mattpocock__skills.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "skills/engineering/wayfinder",
+   "registry": {
+    "skillPath": "skills/engineering/wayfinder/SKILL.md",
+    "source": "mattpocock/skills"
+   },
+   "source": "mattpocock/skills"
+  },
+  "website-audit": {
+   "apps": [
+    "antigravity"
+   ],
+   "source": "own"
+  },
+  "wizard": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/mattpocock__skills.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "skills/engineering/wizard",
+   "registry": {
+    "skillPath": "skills/engineering/wizard/SKILL.md",
+    "source": "mattpocock/skills"
+   },
+   "source": "mattpocock/skills"
+  },
+  "writing-beats": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/mattpocock__skills.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "skills/in-progress/writing-beats",
+   "registry": {
+    "skillPath": "skills/in-progress/writing-beats/SKILL.md",
+    "source": "mattpocock/skills"
+   },
+   "source": "mattpocock/skills"
+  },
+  "writing-for-agents": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/mattpocock__skills.txt",
+   "path": "skills/productivity/writing-for-agents",
+   "registry": {
+    "skillPath": "skills/productivity/writing-for-agents/SKILL.md",
+    "source": "mattpocock/skills"
+   },
+   "source": "mattpocock/skills"
+  },
+  "writing-fragments": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/mattpocock__skills.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "skills/in-progress/writing-fragments",
+   "registry": {
+    "skillPath": "skills/in-progress/writing-fragments/SKILL.md",
+    "source": "mattpocock/skills"
+   },
+   "source": "mattpocock/skills"
+  },
+  "writing-shape": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity"
+   ],
+   "license": "licenses/mattpocock__skills.txt",
+   "links": {
+    "claude": "agents"
+   },
+   "path": "skills/in-progress/writing-shape",
+   "registry": {
+    "skillPath": "skills/in-progress/writing-shape/SKILL.md",
+    "source": "mattpocock/skills"
+   },
+   "source": "mattpocock/skills"
+  },
+  "xray": {
+   "apps": [
+    "agents",
+    "claude",
+    "antigravity",
+    "gemini",
+    "antigravity-old"
+   ],
+   "source": "own"
+  }
+ }
+}

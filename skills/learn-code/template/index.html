@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Course map</title>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="hub" data-root=".">
+<section class="hero">
+  <h1 id="course-title">Course</h1>
+  <p class="lede" id="course-goal"></p>
+  <p class="source"><span data-xp-total>0</span> XP earned. Finish a lesson, then tell Claude "next lesson" in chat.</p>
+  <div class="xpbar"><i></i></div>
+</section>
+<h2>Roadmap</h2>
+<div id="skill-map"></div>
+<h2>Lessons</h2>
+<div class="lesson-grid" id="grid"></div>
+<h2>Parts that made no sense</h2>
+<div id="confused-list"></div>
+
+<script src="course.js"></script>
+<script>
+  document.getElementById('course-title').textContent = COURSE.title;
+  document.getElementById('course-goal').textContent = COURSE.goal || '';
+  document.title = COURSE.title;
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  document.getElementById('grid').innerHTML = COURSE.lessons.map(l => {
+    const concepts = l.pages.flatMap(p => (p.concepts || []).map(c => c.name));
+    return `<a class="lesson-card" href="lessons/${l.pages[0].id}.html">
+      <span class="num">${String(l.n).padStart(2, '0')}</span>
+      <span><h3>${esc(l.title)}</h3><span class="meta">${esc(concepts.join(', ') || l.goal || '')}</span></span>
+      <span class="meta">${l.pages.length} page${l.pages.length > 1 ? 's' : ''}</span></a>`;
+  }).join('');
+</script>
+<script src="assets/icons.js"></script>
+<script src="assets/nav.js"></script>
+<script src="assets/words.js"></script>
+<script src="assets/map.js"></script>
+</body>
+</html>

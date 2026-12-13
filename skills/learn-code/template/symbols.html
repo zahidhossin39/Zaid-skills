@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Symbols cheat sheet</title>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="symbols" data-root=".">
+<section class="hero">
+  <h1>Symbols cheat sheet</h1>
+  <p class="lede">Every symbol used in JavaScript and Python, what it is called, how to read it aloud, and what it does.</p>
+  <p class="source">Hover any symbol in lesson code for a quick reminder, or search here anytime.</p>
+</section>
+
+<div class="symbols-toolbar">
+  <input type="text" id="sym-search" class="sym-search-input" placeholder="Search by symbol, name, or meaning..." aria-label="Search symbols">
+  <div class="lang-filters" role="group" aria-label="Filter by language">
+    <button type="button" class="btn ghost lang-btn active" data-filter="all">All</button>
+    <button type="button" class="btn ghost lang-btn" data-filter="js">JavaScript</button>
+    <button type="button" class="btn ghost lang-btn" data-filter="python">Python</button>
+  </div>
+</div>
+
+<div id="symbols-container">
+  <h2>Storing</h2>
+  <div class="sym-group" data-group="Storing"></div>
+
+  <h2>Comparing</h2>
+  <div class="sym-group" data-group="Comparing"></div>
+
+  <h2>Math</h2>
+  <div class="sym-group" data-group="Math"></div>
+
+  <h2>Logic</h2>
+  <div class="sym-group" data-group="Logic"></div>
+
+  <h2>Grouping (brackets)</h2>
+  <div class="sym-group" data-group="Grouping (brackets)"></div>
+
+  <h2>Text</h2>
+  <div class="sym-group" data-group="Text"></div>
+
+  <h2>Structure</h2>
+  <div class="sym-group" data-group="Structure"></div>
+
+  <h2>Comments</h2>
+  <div class="sym-group" data-group="Comments"></div>
+</div>
+<div id="sym-no-results" class="source" style="display:none; padding:24px 0;">No symbols found matching your search.</div>
+
+<script src="course.js"></script>
+<script src="assets/icons.js"></script>
+<script src="assets/nav.js"></script>
+<script src="assets/symbols.js"></script>
+</body>
+</html>
